@@ -1,0 +1,12 @@
+{
+  "name": "node-js-engine",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "crawl": "node src/index.js"
+  },
+  "dependencies": {
+    "playwright": "^1.54.0"
+  }
+}

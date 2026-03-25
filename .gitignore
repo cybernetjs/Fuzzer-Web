@@ -1,0 +1,8 @@
+results/*
+!results/.gitkeep
+configs/fuzz_gui.json
+configs/fuzz_docker.json
+node_modules/
+__pycache__/
+*.pyc
+target/

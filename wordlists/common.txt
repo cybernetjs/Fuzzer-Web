@@ -1,0 +1,12 @@
+admin
+login
+dashboard
+api
+graphql
+v1
+v2
+internal
+debug
+backup
+old
+staging

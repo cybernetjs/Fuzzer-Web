@@ -1,0 +1,19 @@
+{
+  "target_url": "https://example.com/FUZZ",
+  "method": "GET",
+  "headers": {
+    "User-Agent": "FuzzerWeb/0.1 (authorized-security-testing)",
+    "Accept": "*/*"
+  },
+  "concurrency": 30,
+  "rate_per_second": 40,
+  "timeout_seconds": 10,
+  "wordlist_path": "../wordlists/common.txt",
+  "match_status": [200, 204, 301, 302, 401, 403],
+  "match_regex": ["admin", "token", "debug", "sql", "exception"],
+  "output_path": "results/fuzz_results.jsonl",
+  "follow_redirects": false,
+  "proxy": "",
+  "max_body_bytes": 1048576,
+  "include_response_body": false
+}

@@ -1,0 +1,16 @@
+services:
+  fuzzer-web:
+    build:
+      context: .
+      dockerfile: docker/Dockerfile
+    environment:
+      TARGET_URL: ${TARGET_URL:-https://example.com}
+      WORDLIST_PATH: ${WORDLIST_PATH:-/app/wordlists/common.txt}
+      EXTENSIONS: ${EXTENSIONS:-}
+      CONCURRENCY: ${CONCURRENCY:-30}
+      RATE_PER_SECOND: ${RATE_PER_SECOND:-40}
+      TIMEOUT_SECONDS: ${TIMEOUT_SECONDS:-10}
+    volumes:
+      - ./results:/app/results
+      - ./wordlists:/app/wordlists:ro
+      - ./configs:/app/configs
